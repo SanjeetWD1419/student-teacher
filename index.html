@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Student-Teacher Booking</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">
+        <div class="mark">ST</div>
+        <div>
+          <div style="font-weight:700">Student-Teacher Booking</div>
+          <div class="small">Book meetings with lecturers — fast & simple</div>
+        </div>
+      </div>
+      <div id="auth-actions"></div>
+    </div>
+
+    <div class="card fade-up" id="auth-card">
+      <h3>Register or Login</h3>
+      <div class="grid">
+        <div>
+          <h4>Register</h4>
+          <div class="form-row">
+            <input id="reg-name" class="input" placeholder="Full name">
+            <input id="reg-email" class="input" placeholder="Email">
+          </div>
+          <div class="form-row">
+            <input id="reg-password" class="input" placeholder="Password" type="password">
+            <select id="reg-role" class="input">
+              <option value="student">Student</option>
+              <option value="teacher">Teacher</option>
+            </select>
+          </div>
+          <div>
+            <button id="btn-register" class="btn">Register</button>
+          </div>
+        </div>
+
+        <div>
+          <h4>Login</h4>
+          <div class="form-row">
+            <input id="login-email" class="input" placeholder="Email">
+            <input id="login-password" class="input" placeholder="Password" type="password">
+          </div>
+          <div>
+            <button id="btn-login" class="btn">Login</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card fade-up" id="search-card">
+      <h3>Search Teachers</h3>
+      <div class="search">
+        <input id="search-text" class="input" placeholder="Name or department">
+        <button id="btn-search" class="btn ghost">Search</button>
+      </div>
+      <div id="teacher-list"></div>
+    </div>
+
+    <div class="card fade-up">
+      <h4>How it works</h4>
+      <ol>
+        <li>Register as a student or teacher.</li>
+        <li>Students search teachers and book an appointment (propose date/time + purpose).</li>
+        <li>Teacher or Admin approves/cancels the appointment.</li>
+      </ol>
+    </div>
+
+    <div class="footer small">Built with HTML/CSS/JS & Firebase</div>
+  </div>
+
+  <script type="module" src="scripts/index-main.js"></script>
+</body>
+</html>

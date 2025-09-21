@@ -1,0 +1,40 @@
+/* styles/styles.css - basic layout + simple animation */
+:root{
+  --primary:#0b63d6;
+  --accent:#f6b042;
+  --muted:#666;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:12px;
+  --shadow: 0 6px 20px rgba(11,99,214,0.08);
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:#111}
+.container{max-width:1100px;margin:28px auto;padding:22px}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#7fb1ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.btn{display:inline-block;background:var(--primary);color:white;padding:10px 14px;border-radius:8px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--primary);border:1px solid rgba(11,99,214,0.12)}
+.form-row{display:flex;gap:10px;margin-bottom:10px}
+.input,textarea,select{
+  width:100%;padding:10px;border-radius:8px;border:1px solid #e2e8f0;background:#fff;outline:none
+}
+.small{font-size:0.9rem;color:var(--muted)}
+.table{width:100%;border-collapse:collapse;margin-top:8px}
+.table th, .table td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+.status-pill{padding:6px 8px;border-radius:999px;font-size:0.85rem}
+.status-approved{background:#e6ffef;color:#057a3b}
+.status-pending{background:#fff7e6;color:#b76d00}
+.search{display:flex;gap:8px;align-items:center}
+.fade-up{animation:fadeUp .45s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.footer{margin-top:28px;text-align:center;color:var(--muted)}
+/* responsive */
+@media (max-width:640px){
+  .form-row{flex-direction:column}
+}

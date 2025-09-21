@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Student Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo"><div class="mark">STD</div><div><div style="font-weight:700">Student Dashboard</div><div class="small">View & manage your appointments</div></div></div>
+      <div><a href="index.html" class="btn ghost">Open site</a></div>
+    </div>
+
+    <div class="card">
+      <h3>My Appointments</h3>
+      <div id="my-appointments"></div>
+    </div>
+
+    <div class="card">
+      <h3>Search & Book</h3>
+      <div class="form-row">
+        <input id="search-text" class="input" placeholder="Search teacher">
+        <button id="btn-search" class="btn ghost">Search</button>
+      </div>
+      <div id="search-results"></div>
+    </div>
+  </div>
+
+  <script type="module" src="scripts/student-main.js"></script>
+</body>
+</html>
